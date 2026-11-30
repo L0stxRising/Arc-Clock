@@ -2,7 +2,7 @@
 
 Arc Clock Is a 4 key Custom Iron man ARC reactor Themed Clock made by me (L0stsky)!!! Its my first project with a pcb.
 
-![Arc Clock](imgs/case.png)
+![Arc Clock](imgs/Main.png)
 
 
 ---
@@ -24,36 +24,6 @@ DHT11 Sensor
 4* Mx cherry switches and keycaps
 Mini 360 Buck
 3D printed Case
-
----
-
-## Operating Modes (Cycle with Button 3)
-Arc Clock has 3 Modes:
-
-1. **Mode 0: Iron Man Arc Clock HUD**
-   - Animated Arc Reactor graphic with rotating spokes.
-   - Large digital clock (`HH:MM:SS`).
-   - Live DHT11 temperature and humidity.
-   - WiFi connection & alarm status.
-   - Tap Touch Sensor for Repulsor blast sound.
-
-2. **Mode 1: Telemetry Dashboard**
-   - Visual bar for Temperature and Humidity
-   - WiFi network status.
-   - Touch sensor state, uptime, and available RAM.
-
-3. **Mode 2: "Arc Dodger" Mini-Game**
-   - Fly the Iron Man armor dodging incoming missiles and drones.
-   - **B1**: Thrust Up
-   - **B2**: Dive Down
-   - **Touch Sensor**: Fire Repulsor Beam laser
-   - **B4**: Reboot suit / restart game on crash
-
-4. **Mode 3: Alarm Protocol & SFX Test**
-   - **B1**: Increment Hour
-   - **B2**: Increment Minute
-   - **B4**: Toggle Alarm ON/OFF
-   - **Touch Sensor**: Trigger Repulsor sound effect test
 
 ---
 
