@@ -71,3 +71,4 @@ Mini 360 Buck
 ## Creator
 Made by L0stsky ;D with KiCad
 
+
