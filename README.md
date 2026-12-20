@@ -26,6 +26,27 @@ Mini 360 Buck
 3D printed Case
 
 ---
+## Bill of Materials (BOM)
+
+| Item | Component | Description | Qty |
+|---:|:---|:---|---:|
+| 1 | MX Keyboard Switches | Cherry MX Style Mechanical Switches | 12 |
+| 2 | DSA Keycaps | White Blank DSA Keycaps | 12 |
+| 3 | 1N4148 Diodes | High-speed switching diodes (Through-Hole) | 12 |
+| 4 | 2.25" TFT Screen | 76x284 Color TFT LCD Display (ST7789) | 1 |
+| 5 | Piezo Buzzer | 3.3V Active/Passive Piezo Buzzer | 1 |
+| 6 | Male Pin Header | 2.54mm 1x8 Pin Male Header | 1 |
+| 7 | Jumper Wires | 20cm Female-Female Jumper Wires | 8 |
+| 8 | Heatset Inserts | M3x5x4mm Brass Threaded Inserts | 8 |
+| 9 | M3 Screws | M3 x 8mm Hex/Button Head Screws | 4 |
+| 10 | M3 Screws | M3 x 16mm Hex/Button Head Screws | 4 |
+| 11 | 10k Resistor | 10k Ohm 1/4W Metal Film Resistor | 1 |
+| 12 | Terminal Block | 2-Pin 5.00mm Pitch Screw Terminal Block | 1 |
+| 13 | Arc-Clock PCB | Custom 2-Layer Arc-Clock Circuit Board | 1 |
+| 14 | Main Case | 3D Printed Main Enclosure Shell | 1 |
+---
+
+---
 
 ## A web Control!!
 1. Has auto Connect to wifi (set the creds in the Code) and Auto Updates Time!!
