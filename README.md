@@ -30,9 +30,9 @@ Mini 360 Buck
 
 | Item | Component | Description | Qty |
 |---:|:---|:---|---:|
-| 1 | MX Keyboard Switches | Cherry MX Style Mechanical Switches | 12 |
-| 2 | DSA Keycaps | White Blank DSA Keycaps | 12 |
-| 3 | 1N4148 Diodes | High-speed switching diodes (Through-Hole) | 12 |
+| 1 | MX Keyboard Switches | Cherry MX Style Mechanical Switches | 4 |
+| 2 | DSA Keycaps | White Blank DSA Keycaps | 4 |
+| 3 | 1N4148 Diodes | High-speed switching diodes (Through-Hole) | 1 |
 | 4 | 2.25" TFT Screen | 76x284 Color TFT LCD Display (ST7789) | 1 |
 | 5 | Piezo Buzzer | 3.3V Active/Passive Piezo Buzzer | 1 |
 | 6 | Male Pin Header | 2.54mm 1x8 Pin Male Header | 1 |
